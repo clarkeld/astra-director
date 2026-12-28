@@ -185,13 +185,12 @@ dialog{max-width:min(480px,93vw);background:#1c2024;color:var(--ink);border:1px 
   <div class="row" id="types"></div>
   <input class="push" type="search" placeholder="搜索名称或编号" id="query" aria-label="搜索风格">
   <select id="styleGroup" aria-label="按内容分类"><option value="">所有内容</option></select>
-  <select id="styleFrom" aria-label="风格来源"><option value="">全部来源</option><option value="M">AI先生</option><option value="A">Astra 设计</option></select>
   <select id="styleFilter" aria-label="筛选喜好"><option value="">全部标记</option><option value="yes">喜欢</option><option value="no">不喜欢</option><option value="picked">本片选用</option><option value="new">未评价</option></select>
  </div>
  <p id="styleWarning" role="status"></p>
  <div id="styleGrid"></div>
  <div class="empty" id="noStyle" hidden>没有符合条件的风格。 <button id="resetFilter">显示全部</button></div>
- <p id="styleMeta">公开版提供文字卡片，未附视频。M 系列来自 <a href="https://aimr-edit-guide.focalfox32.chatgpt.site/#library" target="_blank" rel="noreferrer noopener">AI先生剪辑手册 ↗</a>，仅供参考。选用后按你的素材重新设计。喜好和清单保存在当前浏览器，交接前不会发送给助手。</p>
+ <p id="styleMeta">本库提供方法笔记，选用不包含素材授权。构图与审片参考 <a href="https://aimr-edit-guide.focalfox32.chatgpt.site/" target="_blank" rel="noreferrer noopener">李豪《AI先生剪辑手册》 ↗</a>。喜好和清单保存在当前浏览器，交接前不会发送给助手。</p>
 </section>
 <dialog id="styleDialog" aria-labelledby="styleName">
  <div class="row"><h2 id="styleName"></h2><button class="ghost push" id="styleClose" aria-label="关闭风格预览">✕</button></div>
@@ -199,7 +198,7 @@ dialog{max-width:min(480px,93vw);background:#1c2024;color:var(--ink);border:1px 
  <div class="row wrap"><small id="styleInfo"></small><button id="cueStyle" class="active push" hidden>看关键处</button><button id="slow" class="ghost">0.5× 慢放</button><button class="ghost" id="earlier">上一条</button><button class="ghost" id="later">下一条</button></div>
  <p id="styleDesc"></p><div id="sampleTips" hidden><div id="hintStyle"></div><small id="readStyle"></small></div><div id="styleVote"></div>
 </dialog>
-<script type="application/json" id="styleData">[{"id":"C01","name":"潮汐之间","tags":"布局 动效","group":"电影片头","desc":"等浪线退到字的上方，片名才在深水里显清。","hint":"约 0.7 秒后四个字错开显影，2.8 秒时字距收稳。观察白色浪线和笔画有没有争抢视线。背景没有安静的区域时，宁可推迟亮题。"},{"id":"R01","name":"沿着水声找冰岛","tags":"布局 动效","group":"旅行地图","desc":"镜头从一处瀑布换到另一处，地图上的点也随之落定。","hint":"3.00、6.50 秒地点和画面一起切换。左边看实拍，右边看相对位置。线只表示看片顺序，不能当作真实行程。"},{"id":"W01","name":"底片里的下一秒","tags":"布局 动效","group":"动态照片墙","desc":"红笔圈住一格，黑白底片恢复颜色，下一秒猫走动了。","hint":"从 0.88 秒开始圈选第十格，约 4.42 秒回到完全相同的实拍帧。适合连拍或有对应视频的相片，照片没有后续动作时停在定帧。"},{"id":"K01","name":"风的弧线","tags":"特效 动效","group":"人物跟踪","desc":"指示点跟着滑雪者移动，文字在身体左上方留出距离。","hint":"约 2.25 秒锁定，落地后随人滑行，5.54 秒前收掉标记。跟的是身体附近的点，字留在动作路径之外。多人交错或被挡住时须重找参照。"},{"id":"G03","name":"一朵花的四个小时","tags":"布局 动效","group":"成长时间轴","desc":"花朵的位置保持不变，右页的时间刻度和花瓣一起向前。","hint":"右边花苞开始展开时对照刻度。计时来自原作每帧 20 秒的说明，显示相对小时与分钟。做成长片时优先对齐姿态，日期不能核实时只标阶段。"},{"id":"T02","name":"列车驶过，海出现了","tags":"转场 剪辑","group":"前景遮挡","desc":"让列车带走站台，车尾后面直接露出海岸。","hint":"3.33–3.58 秒看车尾曲线，建议 0.5 倍慢放。先切到近景，让车身填满画幅，逐帧跟随离开的边缘。两地仅作想象性转场。"},{"id":"J01","name":"水声入夏","tags":"布局 动效","group":"日系旅行","desc":"先看水纹，等瀑布铺满画面，再让竖排片名浮现。","hint":"1.25 秒从暗部细节切至全景。竖题晚一步进入左侧阴影，避开水柱。亮背景要先找空白处。"},{"id":"G01","name":"一页羽毛手记","tags":"布局 动效","group":"成长相册","desc":"三张照片依次落下，最后才写下这一页的题注。","hint":"看 0.29、1.21、2.13 秒如何逐张落位。保留前一张作参照，图色取自羽毛和岩石。示范取自同一只幼鸭的短暂动作。"},{"id":"P01","name":"球呢？","tags":"特效 动效","group":"亲子趣味","desc":"留住扑空般的停顿，画面恢复后才给第二个笑点。","hint":"约 1.83 秒增加 22 帧定格，恢复后猫绕过去，花字随后出现。字是编辑的旁观评论。可对比 D02 的连续动作。"},{"id":"D01","name":"理一理小翅膀","tags":"剪辑","group":"家庭纪实","desc":"从完整动作切入细节，再退回原景，时间连续。","hint":"3.79 秒切近，5.58 秒回全景。用同一条视频裁切模拟不同景别，不跳过梳羽。用于系鞋带、搭积木等动作。"},{"id":"H01","name":"愿望长出了形状","tags":"动效 特效","group":"手绘花字","desc":"冰激凌和雨云跟着回答出现，手绘线条慢半拍。","hint":"0.7 秒后画甜筒，约 3.1 秒开始下雨。用虚线偏移控制逐笔显现，避免遮脸和手。对白来自成人回忆，字幕为意译。"},{"id":"N01","name":"同一块岩石","tags":"转场 剪辑","group":"自然转场","desc":"先对齐岩石的轮廓，再让水流接过视线。","hint":"2.50 秒借崖边岩石作视觉锚点，约两帧叠化。两个取景的透视不同，水花有轻微变化。只表达空间联系。"},{"id":"G02","name":"一寸新绿","tags":"布局 剪辑","group":"成长相册","desc":"左边留住起点，右边让约五小时的生长继续。","hint":"4.5 秒后对照芽尖和土粒。左右来自同一段延时，左侧定格，右侧加速。换家庭照片时先找同一件物品或相同姿势。"},{"id":"S01","name":"最后一句以后","tags":"剪辑","group":"舞台高光","desc":"表演者转身，镜头退回现场，把收尾留给观众。","hint":"3.67 秒从近景回到全场。核对转身、手势和空间变化。这是公开演出的原有切换节选，不是重新制作的多机位镜头。"},{"id":"D02","name":"再等它走两步","tags":"剪辑","group":"家庭纪实","desc":"玩具和猫一直同框，耐心等它绕到另一侧。","hint":"约 2.3 秒后主体开始绕行。整段保持连续，不加字。与 P01、B02 同源，可比较真实时间、喜剧停顿和细节放大的效果。"},{"id":"B01","name":"把下沿留给字幕","tags":"布局 动效","group":"手册新解","desc":"四张旅行照片先排好，双语题注从下方独立出现。","hint":"2.58 秒后检查文字有没有碰到照片名。先把下方约 100 像素留空，再按行高排照片，适配 432 像素高的画面。"},{"id":"B02","name":"大动作，小细节","tags":"布局","group":"手册新解","desc":"左边看猫绕行，右边放大同一时刻的玩具。","hint":"约 2.35 秒左边开始移动，右边保留红盘作参照。两个窗口都取同一帧，避免用错时刻制造因果。"},{"id":"N02","name":"转一圈，换一站","tags":"转场 动效","group":"旅行转场","desc":"圆心不动，用旋转边界把眼前的瀑布换成俯瞰。","hint":"2.25–3.13 秒顺时针扫过。适合章节跳转，想保持连续空间时优先看 N01。"},{"id":"M01","name":"来了各位","tags":"布局 动效","group":"人物口播","desc":"问候落在人物两侧，给脸和手势留出空间。","hint":""},{"id":"M02","name":"左侧三连问","tags":"布局 动效","group":"人物口播","desc":"主角在右，左侧的问题跟着讲述逐行留下。","hint":""},{"id":"M03","name":"三方对阵","tags":"布局 动效","group":"关系图解","desc":"三张卡片先后就位，适合展示三组选手。","hint":""},{"id":"M04","name":"月份章节","tags":"布局 动效","group":"标题章节","desc":"用月份和代表物开启一章，适合旅行日记。","hint":""},{"id":"M05","name":"年度主标题","tags":"动效","group":"标题章节","desc":"先亮年份和片名，再补上写给谁的那句话。","hint":""},{"id":"M06","name":"十部作品海报墙","tags":"布局","group":"素材展示","desc":"两排等宽封面同时展出，适合年度相册。","hint":""},{"id":"M07","name":"人物关键词","tags":"布局 动效","group":"人物口播","desc":"趁画面一侧有空位，把一句话里的重点留下。","hint":""},{"id":"M08","name":"概念连切与影像墙","tags":"转场 特效","group":"标题章节","desc":"几个主题快速切过，落在同一面影像墙上。","hint":""},{"id":"M09","name":"一主三支关系图","tags":"动效 布局","group":"关系图解","desc":"从一个起点连出三站，逐个点亮目的地。","hint":""},{"id":"M10","name":"产品矩阵与合并","tags":"动效","group":"关系图解","desc":"卡片从展开到合一，把几段经历收回同一主题。","hint":""},{"id":"M11","name":"从对阵讲到牌桌","tags":"转场 动效","group":"关系图解","desc":"让并排的卡片换到新场景，保留位置关联。","hint":""},{"id":"M12","name":"同基准价格对比","tags":"动效 布局","group":"关系图解","desc":"横条从同一起点变化，适合比较真实记录。","hint":""},{"id":"M13","name":"悬念剪影","tags":"特效 布局","group":"关系图解","desc":"先用逆光轮廓埋悬念，留到后面再揭晓。","hint":""},{"id":"M14","name":"点名后逐人揭晓","tags":"转场 布局","group":"关系图解","desc":"构图不动，随点名依次切换肖像和姓名。","hint":""},{"id":"M15","name":"手册预告","tags":"布局 动效","group":"素材展示","desc":"一边翻阅相册或手稿，一边留一句说明。","hint":""},{"id":"M16","name":"全屏素材对照","tags":"转场","group":"素材展示","desc":"全屏连续切换同类动作，衬出前后差异。","hint":""},{"id":"M17","name":"教程主旨","tags":"动效 布局","group":"标题章节","desc":"小画面和大标题分列，先点题再进入正文。","hint":""},{"id":"M18","name":"颁奖入围揭晓","tags":"特效 动效","group":"素材展示","desc":"三张编号卡依次亮相，用闪光标记揭晓。","hint":""},{"id":"M19","name":"十二月总览","tags":"布局 动效","group":"标题章节","desc":"月份依次点亮，最后停在全年回顾。","hint":""},{"id":"M20","name":"展望与回人像","tags":"转场","group":"人物口播","desc":"先用远景和年份收束，再回到说话的人。","hint":""},{"id":"L01","name":"纸框向外退","tags":"布局 动效","group":"片头","desc":"纸框向外退，实拍保持原大小，像走进明信片。","hint":""},{"id":"T01","name":"猫爪圆形转场","tags":"转场 特效","group":"趣味","desc":"彩圈从玩具上展开，在纸色盖满画面时换镜。","hint":""},{"id":"F01","name":"手绘动作线","tags":"特效 动效","group":"趣味","desc":"虚线勾出玩具轨迹，短线回应猫爪的动作。","hint":""},{"id":"A01","name":"唱片缓转","tags":"动效 布局","group":"片头","desc":"唱片在下沿缓转，让演出画面保留主位。","hint":""}]</script>
+<script type="application/json" id="styleData">[{"id":"C01","name":"潮汐之间","tags":"布局 动效","group":"电影片头","desc":"等浪线退到字的上方，片名才在深水里显清。","hint":"约 0.7 秒后四个字错开显影，2.8 秒时字距收稳。观察白色浪线和笔画有没有争抢视线。背景没有安静的区域时，宁可推迟亮题。"},{"id":"R01","name":"沿着水声找冰岛","tags":"布局 动效","group":"旅行地图","desc":"镜头从一处瀑布换到另一处，地图上的点也随之落定。","hint":"3.00、6.50 秒地点和画面一起切换。左边看实拍，右边看相对位置。线只表示看片顺序，不能当作真实行程。"},{"id":"W01","name":"底片里的下一秒","tags":"布局 动效","group":"动态照片墙","desc":"红笔圈住一格，黑白底片恢复颜色，下一秒猫走动了。","hint":"从 0.88 秒开始圈选第十格，约 4.42 秒回到完全相同的实拍帧。适合连拍或有对应视频的相片，照片没有后续动作时停在定帧。"},{"id":"K01","name":"风的弧线","tags":"特效 动效","group":"人物跟踪","desc":"指示点跟着滑雪者移动，文字在身体左上方留出距离。","hint":"约 2.25 秒锁定，落地后随人滑行，5.54 秒前收掉标记。跟的是身体附近的点，字留在动作路径之外。多人交错或被挡住时须重找参照。"},{"id":"G03","name":"一朵花的四个小时","tags":"布局 动效","group":"成长时间轴","desc":"只借鉴固定机位与相对时间刻度。开花延时原许可待核，勿使用其画面。","hint":"右边花苞开始展开时对照刻度。计时来自原作每帧 20 秒的说明，显示相对小时与分钟。做成长片时优先对齐姿态，日期不能核实时只标阶段。"},{"id":"T02","name":"列车驶过，海出现了","tags":"转场 剪辑","group":"前景遮挡","desc":"让列车带走站台，车尾后面直接露出海岸。","hint":"3.33–3.58 秒看车尾曲线，建议 0.5 倍慢放。先切到近景，让车身填满画幅，逐帧跟随离开的边缘。两地仅作想象性转场。"},{"id":"J01","name":"水声入夏","tags":"布局 动效","group":"日系旅行","desc":"先看水纹，等瀑布铺满画面，再让竖排片名浮现。","hint":"1.25 秒从暗部细节切至全景。竖题晚一步进入左侧阴影，避开水柱。亮背景要先找空白处。"},{"id":"G01","name":"一页羽毛手记","tags":"布局 动效","group":"成长相册","desc":"三张照片依次落下，最后才写下这一页的题注。","hint":"看 0.29、1.21、2.13 秒如何逐张落位。保留前一张作参照，图色取自羽毛和岩石。示范取自同一只幼鸭的短暂动作。"},{"id":"P01","name":"球呢？","tags":"特效 动效","group":"亲子趣味","desc":"留住扑空般的停顿，画面恢复后才给第二个笑点。","hint":"约 1.83 秒增加 22 帧定格，恢复后猫绕过去，花字随后出现。字是编辑的旁观评论。可对比 D02 的连续动作。"},{"id":"D01","name":"理一理小翅膀","tags":"剪辑","group":"家庭纪实","desc":"从完整动作切入细节，再退回原景，时间连续。","hint":"3.79 秒切近，5.58 秒回全景。用同一条视频裁切模拟不同景别，不跳过梳羽。用于系鞋带、搭积木等动作。"},{"id":"H01","name":"愿望长出了形状","tags":"动效 特效","group":"手绘花字","desc":"冰激凌和雨云跟着回答出现，手绘线条慢半拍。","hint":"0.7 秒后画甜筒，约 3.1 秒开始下雨。用虚线偏移控制逐笔显现，避免遮脸和手。对白来自成人回忆，字幕为意译。"},{"id":"N01","name":"同一块岩石","tags":"转场 剪辑","group":"自然转场","desc":"先对齐岩石的轮廓，再让水流接过视线。","hint":"2.50 秒借崖边岩石作视觉锚点，约两帧叠化。两个取景的透视不同，水花有轻微变化。只表达空间联系。"},{"id":"G02","name":"一寸新绿","tags":"布局 剪辑","group":"成长相册","desc":"左边留住起点，右边让约五小时的生长继续。","hint":"4.5 秒后对照芽尖和土粒。左右来自同一段延时，左侧定格，右侧加速。换家庭照片时先找同一件物品或相同姿势。"},{"id":"S01","name":"最后一句以后","tags":"剪辑","group":"舞台高光","desc":"表演者转身，镜头退回现场，把收尾留给观众。","hint":"3.67 秒从近景回到全场。核对转身、手势和空间变化。这是公开演出的原有切换节选，不是重新制作的多机位镜头。"},{"id":"D02","name":"再等它走两步","tags":"剪辑","group":"家庭纪实","desc":"玩具和猫一直同框，耐心等它绕到另一侧。","hint":"约 2.3 秒后主体开始绕行。整段保持连续，不加字。与 P01、B02 同源，可比较真实时间、喜剧停顿和细节放大的效果。"},{"id":"B01","name":"把下沿留给字幕","tags":"布局 动效","group":"分区构图","desc":"四张旅行照片先排好，双语题注从下方独立出现。","hint":"2.58 秒后检查文字有没有碰到照片名。先把下方约 100 像素留空，再按行高排照片，适配 432 像素高的画面。"},{"id":"B02","name":"大动作，小细节","tags":"布局","group":"分区构图","desc":"左边看猫绕行，右边放大同一时刻的玩具。","hint":"约 2.35 秒左边开始移动，右边保留红盘作参照。两个窗口都取同一帧，避免用错时刻制造因果。"},{"id":"N02","name":"转一圈，换一站","tags":"转场 动效","group":"旅行转场","desc":"圆心不动，用旋转边界把眼前的瀑布换成俯瞰。","hint":"2.25–3.13 秒顺时针扫过。适合章节跳转，想保持连续空间时优先看 N01。"},{"id":"L01","name":"纸框向外退","tags":"布局 动效","group":"片头","desc":"纸框向外退，实拍保持原大小，像走进明信片。","hint":""},{"id":"T01","name":"猫爪圆形转场","tags":"转场 特效","group":"趣味","desc":"彩圈从玩具上展开，在纸色盖满画面时换镜。","hint":""},{"id":"F01","name":"手绘动作线","tags":"特效 动效","group":"趣味","desc":"虚线勾出玩具轨迹，短线回应猫爪的动作。","hint":""},{"id":"A01","name":"唱片缓转","tags":"动效 布局","group":"片头","desc":"唱片在下沿缓转，让演出画面保留主位。","hint":""}]</script>
 
 <dialog id="dialog"><div class="row spread"><h2 id="dt"></h2><button id="close" class="ghost" aria-label="关闭">✕</button></div><div id="body"></div></dialog>
 <div id="toast" role="status" hidden></div>
@@ -562,19 +561,22 @@ function setupStyles(){
  const items=JSON.parse($('styleData').textContent)
  if(!items.length)return
  const pane=$('styles'), modal=$('styleDialog'), player=$('playerStyle'), grid=$('styleGrid'), root=$('styleData').dataset.root||'预览/'
- const prefKey='astra.styles.1', known=new Set(items.map(x=>x.id))
+ const prefKey='astra.styles.public.2', known=new Set(items.map(x=>x.id))
  const target=id=>items.find(x=>x.id===id), label=x=>x.id+' '+x.name
  const selected=()=>items.filter(x=>prefs.picks.includes(x.id))
  const empty=()=>({likes:{},picks:[],memo:''})
  let prefs=empty(), cat='全部', shown=[], active, scrollBack=0,scrollStyle=0
+ const retired=id=>typeof id==='string'&&/^M(?:0[1-9]|1[0-9]|20)$/.test(id)&&!known.has(id)
  const clean=d=>{
   if(!d||!d.likes||!Array.isArray(d.picks)||typeof d.memo!=='string'||d.memo.length>600)throw Error()
   const r=empty()
   for(const [id,val] of Object.entries(d.likes)){
+   if(retired(id))continue
    if(!known.has(id)||!['yes','no'].includes(val))throw Error()
    r.likes[id]=val
   }
   for(const id of new Set(d.picks)){
+   if(retired(id))continue
    if(!known.has(id))throw Error()
    r.picks.push(id)
   }
@@ -582,7 +584,7 @@ function setupStyles(){
   return r
  }
  function warn(){$('styleWarning').textContent='浏览器记录不可用。请及时复制或备份风格。'}
- try{const prev=localStorage.getItem(prefKey);if(prev)prefs=clean(JSON.parse(prev))}catch{warn()}
+ try{const prev=localStorage.getItem(prefKey)??localStorage.getItem("astra.styles.1");if(prev)prefs=clean(JSON.parse(prev))}catch{warn()}
  function persistStyles(){try{localStorage.setItem(prefKey,JSON.stringify(prefs))}catch{warn()}}
  function decide(x){
   const box=create('div','','decide')
@@ -605,7 +607,7 @@ function setupStyles(){
  function preview(x){
   if(!playable(x))return
   active=x;player.pause();player.src=root+x.id+'.mp4';player.poster=x.poster;player.playbackRate=1;$('slow').textContent='0.5× 慢放'
-  $('styleName').textContent=label(x);$('styleInfo').textContent=(x.id.startsWith('M')?'AI先生 · 参考':x.id==='S01'?'原片节选':'Astra · 实测')+' / '+x.group+' / '+x.tags
+  $('styleName').textContent=label(x);$('styleInfo').textContent='本机预览'+' / '+x.group+' / '+x.tags
   $('styleDesc').textContent=x.desc;vote()
   $('sampleTips').hidden=!x.hint;$('cueStyle').hidden=!Number.isFinite(x.at)||x.at<0||x.at>=x.duration
   $('hintStyle').textContent=x.hint||''
@@ -623,8 +625,8 @@ function setupStyles(){
  modal.onclose=()=>{player.pause();player.removeAttribute('src');player.load();active=null}
  $('slow').onclick=()=>{player.playbackRate=player.playbackRate===1 ? 0.5 : 1;$('slow').textContent=player.playbackRate===1?'0.5× 慢放':'恢复 1×'}
  function refresh(){
-  const term=$('query').value.trim().toLowerCase(),group=$('styleGroup').value,src=$('styleFrom').value,f=$('styleFilter').value
-  shown=items.filter(x=>(cat==='全部'||x.tags.includes(cat))&&(!group||x.group===group)&&(!src||(src==='study'&&x.edition===2)||(src==='previous'&&x.hint&&!x.edition)||src===(x.id.startsWith('M')?'M':'A'))&&
+  const term=$('query').value.trim().toLowerCase(),group=$('styleGroup').value,f=$('styleFilter').value
+  shown=items.filter(x=>(cat==='全部'||x.tags.includes(cat))&&(!group||x.group===group)&&
    (!f||(f==='picked'?prefs.picks.includes(x.id):(prefs.likes[x.id]||'new')===f))&&
    [x.id,x.name,x.desc,x.tags,x.group,x.credit,x.hint].join(' ').toLowerCase().includes(term))
   $('styleCount').textContent=shown.length===items.length?String(items.length):shown.length+' / '+items.length
@@ -638,7 +640,7 @@ function setupStyles(){
    const img=create('img'),play=create('span','','start');img.alt='';img.loading='lazy';img.src=x.poster
    play.innerHTML=icon('M7 4L20 12 7 20Z')
    thumb.append(img,play,create('span',x.duration.toFixed(1)+' s','len'))
-   if(!x.hint&&!x.id.startsWith('M'))thumb.append(create('span','Astra 设计','source'))
+   if(!x.hint)thumb.append(create('span','本机预览','source'))
    }
    const h=create('h2',x.name);h.append(create('small',x.id+' · '+x.tags))
    if(x.group)h.append(create('span',x.group,'topic'))
@@ -652,9 +654,9 @@ function setupStyles(){
  }
  for(const type of ['全部','剪辑','转场','特效','布局','动效'])$('types').append(button(type,()=>{cat=type;refresh()}))
  for(const g of new Set(items.map(x=>x.group)))$('styleGroup').add(new Option(g,g))
- for(const id of ['styleGroup','styleFrom','styleFilter'])$(id).onchange=refresh
+ for(const id of ['styleGroup','styleFilter'])$(id).onchange=refresh
  $('query').oninput=refresh
- $('resetFilter').onclick=()=>{cat='全部';for(const id of ['styleGroup','styleFrom','styleFilter','query'])$(id).value='';refresh()}
+ $('resetFilter').onclick=()=>{cat='全部';for(const id of ['styleGroup','styleFilter','query'])$(id).value='';refresh()}
  function list(){
   const rows=create('div');rows.id='styleSheet'
   if(!prefs.picks.length)rows.append(create('p','在卡片下点“本片选用”，就会收进这里。'))
@@ -677,7 +679,7 @@ function setupStyles(){
    if(selected().some(x=>prefs.likes[x.id]==='no'))s.push('选中的不喜欢项仅本片例外。')
    if(prefs.memo.trim())s.push('本片备注：'+prefs.memo.trim())
    if(include.checked)for(const [k,t] of [['yes','喜欢'],['no','不喜欢']])s.push(t+'：'+str(items.filter(x=>prefs.likes[x.id]===k)))
-   s.push('请按实际素材重新设计，先说明用在哪一段。')
+   s.push('只借鉴手法，使用有权使用的素材重新设计，先说明用在哪一段。')
    box.value=s.join('\n')
   }
   include.onchange=updateText;updateText()
@@ -687,7 +689,7 @@ function setupStyles(){
     const f=imp.files[0];if(f.size>200000)throw Error()
     const o=JSON.parse(await f.text());if(o.schema!=='astra-style/1')throw Error()
     const snapshot=clean(o)
-    confirmDo('恢复风格备份？','用备份中的 '+Object.keys(snapshot.likes).length+' 个喜好标记和 '+snapshot.picks.length+' 个选用项替换当前清单、备注与喜好。审片批注不变。','恢复',()=>{prefs=snapshot;persistStyles();refresh()})
+    confirmDo('恢复风格备份？','用备份中的 '+Object.keys(snapshot.likes).length+' 个喜好标记和 '+snapshot.picks.length+' 个选用项替换当前清单、备注与喜好。已下架条目的标记不导入，请保留原备份。审片批注不变。','恢复',()=>{prefs=snapshot;persistStyles();refresh()})
    }catch{$('dt').textContent='备份格式或风格编号不匹配，未恢复';imp.value=''}
   }
   bar.append(imp,button('恢复备份',()=>imp.click(),'ghost'),button('备份全部',()=>{

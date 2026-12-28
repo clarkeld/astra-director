@@ -8,9 +8,15 @@
 
 在 Codex 中打开剪辑项目，把下面这句话发给 Codex。
 
-> 请从 https://github.com/clarkeld/astra-director 安装 `skills/astra-director` 到当前项目的 `.agents/skills/astra-director`。保留我的已有修改，检查 FFmpeg 和 ffprobe 能否实际使用。缺少依赖先告诉我。
+> 请从 https://github.com/clarkeld/astra-director 安装 `skills/astra-director` 到当前项目的 `.agents/skills/astra-director`。请一起安装 22 个预览 MP4，并保留我的已有修改，检查 FFmpeg 和 ffprobe 能否实际使用。缺少依赖先告诉我。
 
 也可以下载 ZIP，解压后把 `skills/astra-director` 整个文件夹复制到项目的 `.agents/skills/`。确认文件路径为 `.agents/skills/astra-director/SKILL.md`。重新打开项目并新建对话，在技能列表中查找 `astra-director`。
+
+## 先看风格
+
+下载并解压[完整安装包](https://github.com/clarkeld/astra-director/archive/refs/heads/main.zip)，用本地浏览器打开 `skills/astra-director/审片台.html`。GitHub 文件页只显示源码。想看转场，可以先试「列车驶过，海出现了」的 0.5 倍慢放。
+
+[海浪片头](skills/astra-director/预览/C01.mp4) · [玫瑰时间轴](skills/astra-director/预览/G03.mp4) · [列车遮挡](skills/astra-director/预览/T02.mp4) · [纸鹤谢幕](skills/astra-director/预览/S01.mp4) · [全部样片及署名](skills/astra-director/风格库.md)
 
 ## 你可以随时改变主意
 
@@ -23,7 +29,7 @@
 
 ## 本地工作台
 
-安装后，打开 Skill 文件夹里的 `审片台.html`，可以筛选 22 张风格卡、标记喜好、整理本片清单。公开版只附文字与出处。选用风格只表示借鉴手法，使用第三方素材前请[核对相关权利](skills/astra-director/风格库.md#素材使用边界)。交付影片时，Codex 会在影片工作目录生成独立的审片页，支持按帧批注和版本对比。批注和喜好保存在当前浏览器，需主动交接，换设备前请备份。
+安装后，打开 Skill 文件夹里的 `审片台.html`，可以筛选 22 张风格卡、标记喜好、整理本片清单。点击封面播放 22 段无声演示，支持慢放和「看关键处」。请保留同目录的 `预览` 文件夹。媒体约 18 MB，观看无需安装剪辑软件。选用风格只表示借鉴手法，使用第三方素材前请[核对相关权利](skills/astra-director/风格库.md#素材使用边界)。交付影片时，Codex 会在影片工作目录生成独立的审片页，支持按帧批注和版本对比。批注和喜好保存在当前浏览器，需主动交接，换设备前请备份。
 
 ## 工具与隐私
 
